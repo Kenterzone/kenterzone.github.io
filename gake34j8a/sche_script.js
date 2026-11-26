@@ -27,7 +27,7 @@ const musicGuid =[
   },
   {
     "mair": "nomal",
-    "date": "Thu.",
+    "date": "xThu.",
     "musiconoroff" : true,
     "musicname": "M!CountDown",
     "musicEP": "953회",
@@ -42,16 +42,16 @@ const musicGuid =[
     "musicname": "Music Bank",
     "musicEP": "1316회",
     "musictime": "17:15KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8"></font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8">Lee YeJi, KIIRAS, HEART OF WOMAN, izna, Keyveatz, H1-KEY, NAYEON(TWICE), A2O SOUL, ADAP, ENHYPEN, KEYVITUP, LNGSHOT, SOMEDAY, KIM HEE JAE, AMPERS&ONE, N.TOP, JANG MINHO, TOMORROW X TOGETHER</font>`
   },
   {
     "mair": "nomal",
     "date": "Sat.",
     "musiconoroff" : true,
     "musicname": "Music Core",
-    "musicEP": "971회",
+    "musicEP": "972회",
     "musictime": "15:05KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8">Baby DONT Cry, UNCHILD, Keyveatz, Jeon Yujin, H1-KEY, CHAERYEONG(ITZY), THEWILDCARDCLUB, CODE ZiGU, KEYVITUP, A2O SOUL, DOMINOES(Ko Gyeol X Do Hyun), FISTBUMP, Yoon Seobin, AIMERS, xikers, AMPERS&ONE, ADAP, NCT DREAM</font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8">Keyveatz, neu, KIIRAS, UNCHILD, Lee YeJi, HEART OF WOMAN, YOONSOOHYUN, H1-KEY, izna, BESTie, NAYEON(TWICE), KEYVITUP, A2O SOUL, AMPERS&ONE, LNGSHOT, ENHYPEN, JANG MINHO, TOMORROW X TOGETHER</font>`
   },
 
   {
@@ -59,9 +59,9 @@ const musicGuid =[
     "date": "Sun.",
     "musiconoroff" : true,
     "musicname": "Inkigayo",
-    "musicEP": "1332회",
+    "musicEP": "1333회",
     "musictime": "14:25KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8">Keyveatz, UNCHILD, CODE ZiGU, HEART OF WOMAN, Baby DONT Cry, H1-KEY, BESTie, Kei, CHAERYEONG(ITZY), N.TOP, FISTBUMP, KEYVITUP, A2O SOUL, LNGSHOT, AMPERS&ONE, ADAP, xikers, Kim Jang Hoon, NCT DREAM, TOMORROW X TOGETHER</font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8"></font>`
   },  ////SP_GUIDE/////
 
 {
