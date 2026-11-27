@@ -61,7 +61,7 @@ const musicGuid =[
     "musicname": "Inkigayo",
     "musicEP": "1333회",
     "musictime": "14:25KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8"></font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8">KIIRAS, Keyveatz, UNCHILD, Lee YeJi, HEART OF WOMAN, izna, H1-KEY, NAYEON(TWICE), Yoon Seobin, KEYVITUP, LNGSHOT, AMPERS&ONE, AIMERS, A2O SOUL, ENHYPEN, TOMORROW X TOGETHER</font>`
   },  ////SP_GUIDE/////
 
 {
