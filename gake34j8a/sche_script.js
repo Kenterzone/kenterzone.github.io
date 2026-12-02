@@ -40,18 +40,18 @@ const musicGuid =[
     "date": "Fri.",
     "musiconoroff" : true,
     "musicname": "Music Bank",
-    "musicEP": "1316회",
+    "musicEP": "1317회",
     "musictime": "17:15KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8">Lee YeJi, KIIRAS, HEART OF WOMAN, izna, Keyveatz, H1-KEY, NAYEON(TWICE), A2O SOUL, ADAP, ENHYPEN, KEYVITUP, LNGSHOT, SOMEDAY, KIM HEE JAE, AMPERS&ONE, N.TOP, JANG MINHO, TOMORROW X TOGETHER</font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8"></font>`
   },
   {
     "mair": "nomal",
     "date": "Sat.",
     "musiconoroff" : true,
     "musicname": "Music Core",
-    "musicEP": "972회",
+    "musicEP": "973회",
     "musictime": "15:05KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8">Keyveatz, neu, KIIRAS, UNCHILD, Lee YeJi, HEART OF WOMAN, YOONSOOHYUN, H1-KEY, izna, BESTie, NAYEON(TWICE), KEYVITUP, A2O SOUL, AMPERS&ONE, LNGSHOT, ENHYPEN, JANG MINHO, TOMORROW X TOGETHER</font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8"></font>`
   },
 
   {
@@ -59,9 +59,9 @@ const musicGuid =[
     "date": "Sun.",
     "musiconoroff" : true,
     "musicname": "Inkigayo",
-    "musicEP": "1333회",
+    "musicEP": "1334회",
     "musictime": "14:25KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8">KIIRAS, Keyveatz, UNCHILD, Lee YeJi, HEART OF WOMAN, izna, H1-KEY, NAYEON(TWICE), Yoon Seobin, KEYVITUP, LNGSHOT, AMPERS&ONE, AIMERS, A2O SOUL, ENHYPEN, TOMORROW X TOGETHER</font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8"></font>`
   },  ////SP_GUIDE/////
 
 {
