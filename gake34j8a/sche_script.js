@@ -42,7 +42,7 @@ const musicGuid =[
     "musicname": "Music Bank",
     "musicEP": "1317회",
     "musictime": "17:15KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8"></font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8">Keyveatz, RED OOPART, CODE ZiGU, Lee YeJi, KIIRAS, HUH JIWON, ILLIT, DDB, Big Ocean, AMPERS&ONE, TNAGR, KIM JONGHYEON, N.TOP, ONF, ENHYPEN, EXO-KASE</font>`
   },
   {
     "mair": "nomal",
@@ -51,7 +51,7 @@ const musicGuid =[
     "musicname": "Music Core",
     "musicEP": "973회",
     "musictime": "15:05KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8"></font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8">neu, OF’CORE, Lee YeJi, KIIRAS, Keyveatz, ILLIT, Kei, AMPERS&ONE, Big Ocean, KEYVITUP, TNAGR, YOO SE YOON & DDB, KIM JONGHYEON, Mark Lee, ONF, ENHYPEN, EXO-KASE</font>`
   },
 
   {
