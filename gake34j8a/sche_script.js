@@ -61,7 +61,7 @@ const musicGuid =[
     "musicname": "Inkigayo",
     "musicEP": "1334회",
     "musictime": "14:25KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8"></font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8">Lee YeJi, KIIRAS, Keyveatz, ILLIT, Big Ocean, AMPERS&ONE, Jang MinHo, KEYVITUP, TNAGR, Haru, KIM JONGHYEON, Domino’s(KOGYEOL X DOHYUN), DDB(feat. You Se-yoon), ONF, EXO-KASE, ENHYPEN</font>`
   },  ////SP_GUIDE/////
 
 {
