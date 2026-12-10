@@ -40,18 +40,18 @@ const musicGuid =[
     "date": "Fri.",
     "musiconoroff" : true,
     "musicname": "Music Bank",
-    "musicEP": "1317회",
+    "musicEP": "1318회",
     "musictime": "17:15KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8">Keyveatz, RED OOPART, CODE ZiGU, Lee YeJi, KIIRAS, HUH JIWON, ILLIT, DDB, Big Ocean, AMPERS&ONE, TNAGR, KIM JONGHYEON, N.TOP, ONF, ENHYPEN, EXO-KASE</font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8">/font>`
   },
   {
     "mair": "nomal",
     "date": "Sat.",
     "musiconoroff" : true,
     "musicname": "Music Core",
-    "musicEP": "973회",
+    "musicEP": "974회",
     "musictime": "15:05KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8">neu, OF’CORE, Lee YeJi, KIIRAS, Keyveatz, ILLIT, Kei, AMPERS&ONE, Big Ocean, KEYVITUP, TNAGR, YOO SE YOON & DDB, KIM JONGHYEON, Mark Lee, ONF, ENHYPEN, EXO-KASE</font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8">OF’CORE, A2O MAY, Keyveatz, Lee YeJi, tripleS Aura, AtHeart, Jung HyeRin, NAVILLERA, Big Ocean, Park Sung On, DDB, KyeongJa C, H&H BOYS, ONF, PARK HYUNKYU</font>`
   },
 
   {
@@ -59,9 +59,9 @@ const musicGuid =[
     "date": "Sun.",
     "musiconoroff" : true,
     "musicname": "Inkigayo",
-    "musicEP": "1334회",
+    "musicEP": "1335회",
     "musictime": "14:25KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8">Lee YeJi, KIIRAS, Keyveatz, ILLIT, Big Ocean, AMPERS&ONE, Jang MinHo, KEYVITUP, TNAGR, Haru, KIM JONGHYEON, Domino’s(KOGYEOL X DOHYUN), DDB(feat. You Se-yoon), ONF, EXO-KASE, ENHYPEN</font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8"></font>`
   },  ////SP_GUIDE/////
 
 {
