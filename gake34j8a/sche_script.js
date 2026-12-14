@@ -73,15 +73,22 @@ const musicGuid =[
     "musicsetlist":`ShowGuest:MC：Choo YoungWoo、Jeemin(izna)<BR/><font color="#adadb8"></font>`
   },{
     "date": "Thu.",
-    "date_date": "12.25",
-    "musicname": "2025 SBS Gayo Daejeon",
+    "date_date": "12.24",
+    "musicname": "2026 SBS Gayo Daejeon-DAY1",
     "musicEP": "",
-    "musictime": "16:50KST",
-    "musicsetlist":`ShowGuest:MC：Young K、Ahn Yujin、Jaemin<BR/><font color="#adadb8"></font>`
+    "musictime": "16:30KST",
+    "musicsetlist":`ShowGuest:MC：Yeonjun、Ahn Yujin、Sungchan<BR/><font color="#adadb8"></font>`
   },{
-    "date": "Wed.",
+    "date": "Fri.",
+    "date_date": "12.25",
+    "musicname": "2026 SBS Gayo Daejeon-DAY2",
+    "musicEP": "",
+    "musictime": "17:30KST",
+    "musicsetlist":`ShowGuest:MC：Unhak、Jisoo、ShinYu<BR/><font color="#adadb8"></font>`
+  },{
+    "date": "Thu.",
     "date_date": "12.31",
-    "musicname": "2025 MBC Gayo Daejeon",
+    "musicname": "2026 MBC Gayo Daejeon",
     "musicEP": "",
     "musictime": "19:50KST",
     "musicsetlist":`ShowGuest:MC：Minho、Annie、Hwang Minhyun<BR/><font color="#adadb8"></font>`
