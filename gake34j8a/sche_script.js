@@ -9,7 +9,7 @@ const musicGuid =[
   },
   {
     "mair": "nomal",
-    "date": "Tue.", 
+    "date": "xTue.", 
     "musiconoroff" : false,
     "musicname": "The Show",
     "musicEP": "395회",
@@ -18,7 +18,7 @@ const musicGuid =[
   },
   {
     "mair": "nomal",
-    "date": "Wed.",
+    "date": "xWed.",
     "musiconoroff" : true,
     "musicname": "ShowChampion",
     "musicEP": "601회",
