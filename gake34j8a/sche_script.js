@@ -37,7 +37,7 @@ const musicGuid =[
 
   {
     "mair": "nomal",
-    "date": "Fri.",
+    "date": "xFri.",
     "musiconoroff" : true,
     "musicname": "Music Bank",
     "musicEP": "1318회",
@@ -49,14 +49,14 @@ const musicGuid =[
     "date": "Sat.",
     "musiconoroff" : true,
     "musicname": "Music Core",
-    "musicEP": "974회",
+    "musicEP": "975회",
     "musictime": "15:05KST",
-    "musicsetlist":`ShowGuest:<font color="#adadb8">OF’CORE, A2O MAY, Keyveatz, Lee YeJi, tripleS Aura, AtHeart, Jung HyeRin, NAVILLERA, Big Ocean, Park Sung On, DDB, KyeongJa C, H&H BOYS, ONF, PARK HYUNKYU</font>`
+    "musicsetlist":`ShowGuest:<font color="#adadb8"></font>`
   },
 
   {
     "mair": "nomal",
-    "date": "Sun.",
+    "date": "xSun.",
     "musiconoroff" : true,
     "musicname": "Inkigayo",
     "musicEP": "1335회",
@@ -66,25 +66,25 @@ const musicGuid =[
 
 {
     "date": "Fri.",
-    "date_date": "12.19",
-    "musicname": "2025 KBS Song Festival Global Festival",
+    "date_date": "12.18",
+    "musicname": "2026 KBS Song Festival Global Festival",
     "musicEP": "",
-    "musictime": "19:15KST",
-    "musicsetlist":`ShowGuest:MC：Jang Doyeon、Moon Sangmin、Minju(ILLIT)<BR/><font color="#adadb8">HITGS, Baby DON'T Cry, CLOSE YOUR EYES, LE SSERAFIM, tripleS, KISS OF LIFE, STAYC, Duoyong, aespa, fromis_9, Lovelyz, EVNNE, AHOF, Li Canyuan, THE BΟΥΖ, P1Harmony, n.SSign, Park Seojin, JANNABI, 10CM, Roy Kim, NCT DREAM, MARK, HAECHAN, CNBLUE</font>`
+    "musictime": "19:00KST",
+    "musicsetlist":`ShowGuest:MC：Choo YoungWoo、Jeemin(izna)<BR/><font color="#adadb8"></font>`
   },{
     "date": "Thu.",
     "date_date": "12.25",
     "musicname": "2025 SBS Gayo Daejeon",
     "musicEP": "",
     "musictime": "16:50KST",
-    "musicsetlist":`ShowGuest:MC：Young K、Ahn Yujin、Jaemin<BR/><font color="#adadb8">ALLDAY PROJECT, Baby DON'T Cry, izna, Hearts2Hearts, KiiiKiii, HITGS, BABYMONSTER, MEOVV, ILLIT, NMIXX , IVE, aespa, ITZY, LE SSERAFIM , AHOF, CORTIS, AxMxP, IDID, SKINZ, &TEAM, Jung Yunho, KEY, NCT DREAM, THE BOYZ, Stray Kids, ATEEZ, TXT , TREASURE, ENHYPEN, BOYNEXTDOOR, ZEROBASEONE, RIIZE, TWS, NCT WISH, NEXZ, KickFlip</font>`
+    "musicsetlist":`ShowGuest:MC：Young K、Ahn Yujin、Jaemin<BR/><font color="#adadb8"></font>`
   },{
     "date": "Wed.",
     "date_date": "12.31",
     "musicname": "2025 MBC Gayo Daejeon",
     "musicEP": "",
     "musictime": "19:50KST",
-    "musicsetlist":`ShowGuest:MC：Minho、Annie、Hwang Minhyun<BR/><font color="#adadb8">ALLDAY PROJECT, HANRORO, KiiiKiii, ILLIT, izna, Hearts2Hearts, aespa, MEOVV, LE SSERAFIM, IVE, NMIXX, ITZY , ATEEZ, BOYNEXTDOOR, CORTIS, IDID, KickFlip, LUCY, NCT DREAM, NCT WISH, NEXZ , PLAVE, RIIZE, Stray Kids , THE BOYZ, TREASURE, TWS, YB , ZEROBASEONE, BEATPELLA HOUSE, Yeonjun, TOMORROW X TOGETHER, Minho</font>`
+    "musicsetlist":`ShowGuest:MC：Minho、Annie、Hwang Minhyun<BR/><font color="#adadb8"></font>`
   }
 ];
 
