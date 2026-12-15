@@ -90,8 +90,8 @@ const musicGuid =[
     "date_date": "12.31",
     "musicname": "2026 MBC Gayo Daejeon",
     "musicEP": "",
-    "musictime": "19:50KST",
-    "musicsetlist":`ShowGuest:MC：Minho、Annie、Hwang Minhyun<BR/><font color="#adadb8"></font>`
+    "musictime": "20:50KST",
+    "musicsetlist":`ShowGuest:MC：Minho、Karina、Dohoon<BR/><font color="#adadb8">TUIDE, A2O LITE, KiiiKiii, RESCENE, Hearts2Hearts, tripleS, IVE, izna, MEOVV, ITZY, NMIXX, Billlie, aespa, fromis_9, SOYEON, Choi Yuri, ALLDAY PROJECT, ALPHA DRIVE ONE, AND2BLE, IDID, KickFlip, A2O SOUL, ATEEZ, LNGSHOT, NCT WISH, NEXZ, PLAVE, RIIZE, Stray Kids, TWS, xikers, Dynamic Duo, YEONJUN, BOYNEXTDOOR, CORTIS, ENHYPEN, TOMORROW X TOGETHER</font>`
   }
 ];
 
